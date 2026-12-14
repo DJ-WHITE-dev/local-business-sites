@@ -1,0 +1,17 @@
+/* Сгенерировано tools/fonts.mjs — Google Fonts (SIL Open Font License 1.1), self-hosted, подмножество символов сайта */
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url(../fonts/sofia-xc.woff2) format("woff2");
+  unicode-range: U+20-7e, U+a0, U+a9, U+ab, U+ae, U+b0-b1, U+b7, U+bb, U+c0-cf, U+d1-dd, U+e0-ef, U+f1-fd, U+ff-101, U+10c-10d, U+112-113, U+122-123, U+12a-12b, U+136-137, U+13b-13c, U+141-146, U+14c-14d, U+156-157, U+15a-15b, U+160-161, U+16a-16b, U+179-17e, U+401, U+410-44f, U+451, U+2013-2014, U+2018-201a, U+201c-201e, U+2022, U+2026, U+202f, U+20ac, U+2116, U+2122, U+2190-2193, U+2212, U+2248, U+2264-2265, U+2500, U+2713;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(../fonts/manrope.woff2) format("woff2");
+  unicode-range: U+20-7e, U+a0, U+a9, U+ab, U+ae, U+b0-b1, U+b7, U+bb, U+c0-cf, U+d1-dd, U+e0-ef, U+f1-fd, U+ff-101, U+10c-10d, U+112-113, U+122-123, U+12a-12b, U+136-137, U+13b-13c, U+141-146, U+14c-14d, U+156-157, U+15a-15b, U+160-161, U+16a-16b, U+179-17e, U+401, U+410-44f, U+451, U+2013-2014, U+2018-201a, U+201c-201e, U+2022, U+2026, U+202f, U+20ac, U+2116, U+2122, U+2190-2193, U+2212, U+2248, U+2264-2265, U+2500, U+2713;
+}

@@ -1,0 +1,20 @@
+{
+  "name": "kohvik-lumi-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Демо-сайт кафе-пекарни «Kohvik Lumi» (Нарва): меню, бизнес-ланч, бронь столика, кейтеринг. RU / ET / EN.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:noindex": "node scripts/build.mjs --noindex",
+    "serve": "node scripts/serve.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs",
+    "check:images": "node scripts/check-images.mjs",
+    "qa": "node scripts/qa.mjs check",
+    "screenshots": "node scripts/qa.mjs shots",
+    "lighthouse": "node scripts/lighthouse.mjs"
+  }
+}

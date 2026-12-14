@@ -1,0 +1,26 @@
+Lighthouse 12.6 — локальный прогон (node tools/serve.mjs dist 4173), 18.11.2026
+Категории: Performance / Accessibility / Best Practices / SEO
+
+МОБИЛЬНЫЙ профиль (эмуляция Moto G Power, медленный 4G, CPU ×4 — самый строгий режим)
+  /                      94 / 100 / 100 / 100   FCP 1.4 s  LCP 3.0 s  TBT  90 ms  CLS 0
+  /rooms.html            93 / 100 / 100 / 100   FCP 1.2 s  LCP 2.5 s  TBT 250 ms  CLS 0
+  /room-suite.html       95 / 100 / 100 / 100   FCP 1.0 s  LCP 2.6 s  TBT  90 ms  CLS 0   (повторы: 97, 94)
+  /booking.html          98 / 100 / 100 / 100   FCP 1.2 s  LCP 2.3 s  TBT  50 ms  CLS 0
+  /offers.html           96 / 100 / 100 / 100   FCP 1.2 s  LCP 2.8 s  TBT   0 ms  CLS 0
+  /about.html            95 / 100 / 100 / 100   FCP 1.4 s  LCP 2.8 s  TBT  90 ms  CLS 0
+  /et/index.html         95 / 100 / 100 / 100   FCP 1.2 s  LCP 2.8 s  TBT 110 ms  CLS 0
+  /en/rooms.html         97 / 100 / 100 / 100   FCP 1.2 s  LCP 2.4 s  TBT 100 ms  CLS 0
+
+ДЕСКТОП
+  /                     100 / 100 / 100 / 100   LCP 0.8 s
+  /rooms.html           100 / 100 / 100 / 100   LCP 0.6 s
+  /room-wave.html       100 / 100 / 100 / 100   LCP 0.6 s
+  /booking.html         100 / 100 / 100 / 100   LCP 0.5 s
+  /offers.html          100 / 100 / 100 / 100   LCP 0.6 s
+  /about.html           100 / 100 / 100 / 100   LCP 0.8 s
+
+Примечания
+- Мобильная «Производительность» на локальной машине колеблется на ±3–5 пунктов от прогона к прогону
+  (один из прогонов страницы номера дал 85 из-за фоновой нагрузки, повторы — 94–97).
+- На Netlify (CDN, HTTP/2, brotli) результат обычно не хуже. Проверить: https://pagespeed.web.dev
+- Фото грузятся с images.unsplash.com (AVIF/WebP, srcset). Проверка ссылок: screenshots/image-check.txt

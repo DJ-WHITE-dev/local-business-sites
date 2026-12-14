@@ -1,0 +1,8 @@
+# Нужен только при деплое через Git (Netlify сам соберёт сайт).
+# Для Netlify Drop просто перетащите папку dist/ — этот файл не используется.
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-18T18:52:30.402Z",
+  "formFactor": "mobile",
+  "rows": [
+    {
+      "page": "ru/index.html",
+      "perf": 95,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "2.0 s",
+      "lcp": "2.6 s",
+      "tbt": "80 ms",
+      "cls": "0.029"
+    },
+    {
+      "page": "ru/menu.html",
+      "perf": 93,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "2.0 s",
+      "lcp": "2.9 s",
+      "tbt": "120 ms",
+      "cls": "0"
+    },
+    {
+      "page": "ru/booking.html",
+      "perf": 98,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.8 s",
+      "lcp": "2.2 s",
+      "tbt": "50 ms",
+      "cls": "0"
+    },
+    {
+      "page": "ru/catering.html",
+      "perf": 96,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.8 s",
+      "lcp": "2.4 s",
+      "tbt": "110 ms",
+      "cls": "0"
+    },
+    {
+      "page": "ru/contacts.html",
+      "perf": 95,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "2.1 s",
+      "lcp": "2.4 s",
+      "tbt": "90 ms",
+      "cls": "0"
+    },
+    {
+      "page": "et/index.html",
+      "perf": 95,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.8 s",
+      "lcp": "2.6 s",
+      "tbt": "70 ms",
+      "cls": "0"
+    },
+    {
+      "page": "et/menu.html",
+      "perf": 93,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.8 s",
+      "lcp": "3.0 s",
+      "tbt": "110 ms",
+      "cls": "0.021"
+    },
+    {
+      "page": "et/booking.html",
+      "perf": 96,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.5 s",
+      "lcp": "2.1 s",
+      "tbt": "180 ms",
+      "cls": "0"
+    },
+    {
+      "page": "et/catering.html",
+      "perf": 97,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.8 s",
+      "lcp": "2.3 s",
+      "tbt": "50 ms",
+      "cls": "0"
+    },
+    {
+      "page": "et/contacts.html",
+      "perf": 97,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.8 s",
+      "lcp": "2.3 s",
+      "tbt": "80 ms",
+      "cls": "0"
+    },
+    {
+      "page": "en/index.html",
+      "perf": 98,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.5 s",
+      "lcp": "2.3 s",
+      "tbt": "80 ms",
+      "cls": "0.013"
+    },
+    {
+      "page": "en/menu.html",
+      "perf": 95,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.5 s",
+      "lcp": "2.6 s",
+      "tbt": "120 ms",
+      "cls": "0"
+    },
+    {
+      "page": "en/booking.html",
+      "perf": 96,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.5 s",
+      "lcp": "2.0 s",
+      "tbt": "180 ms",
+      "cls": "0"
+    },
+    {
+      "page": "en/catering.html",
+      "perf": 95,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.5 s",
+      "lcp": "2.2 s",
+      "tbt": "200 ms",
+      "cls": "0"
+    },
+    {
+      "page": "en/contacts.html",
+      "perf": 97,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "fcp": "1.8 s",
+      "lcp": "2.3 s",
+      "tbt": "80 ms",
+      "cls": "0"
+    }
+  ]
+}

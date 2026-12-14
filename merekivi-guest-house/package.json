@@ -1,0 +1,18 @@
+{
+  "name": "merekivi-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo website for a fictional boutique guest house in Narva-Jõesuu (RU/ET/EN). Zero dependencies.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node tools/serve.mjs dist 4173",
+    "check-images": "node tools/check-images.mjs dist",
+    "fonts": "node tools/fonts.mjs",
+    "screenshots": "node tools/shots.mjs screens",
+    "og": "node tools/shots.mjs og"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "autopunkt-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Демо-сайт автосервиса AutoPunkt (Нарва): RU/ET, онлайн-запись, калькулятор шиномонтажа. Статика без зависимостей.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node tools/serve.mjs 8080",
+    "check": "node tools/check.mjs",
+    "qa": "node tools/qa.mjs",
+    "shots": "node tools/shoot.mjs screens",
+    "og": "node tools/shoot.mjs og",
+    "fonts": "node tools/fonts.mjs"
+  }
+}
